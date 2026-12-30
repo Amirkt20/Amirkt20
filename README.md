@@ -27,10 +27,14 @@ My curiosity about science started with astronomy. I earned a bronze medal in th
 
 ## Selected work
 
-| Project | What it's about |
-| :--- | :--- |
-| [**Orbit Study Space** ↗](https://orbit-study-space.pages.dev/) | An interactive study space with a focus timer, progress tracking, shared rankings, music and animated backgrounds. |
-| [**Iron Azi**](https://github.com/Amirkt20/iron-azi) | A home-gym fitness app with exercise guides, calorie tracking and a configurable 3D coach. |
+| Project | What it's about | Links |
+| :--- | :--- | :--- |
+| **Sento** | A restaurant and bar reservation platform for the Netherlands, with table selection and venue management. | [Repository](https://github.com/Amirkt20/sento) · [Demo](https://sento-demo.onrender.com/#/tour) |
+| **LingoBeat** | An English-learning app for Persian speakers, combining music, AI conversation tutors, translations and spaced review. | [Repository](https://github.com/Amirkt20/LingoBeat) |
+| **Orbit Study Space** | A study platform with focus timers, flashcards, exam planning, shared rankings, music and animated backgrounds. | [Repository](https://github.com/Amirkt20/orbit-study-space) · [Live app](https://orbit-study-space.pages.dev/) |
+| **Sherlost** | A visual lost-and-found application that helps identify items from images. | [Repository](https://github.com/Amirkt20/sherlost) |
+| **Iron Azi** | A home-gym fitness app with exercise guides, calorie tracking and a configurable 3D coach. | [Repository](https://github.com/Amirkt20/iron-azi) |
+| **Invoice Processing** | University team project: an invoice processing service using a REST API, automated matching and cloud infrastructure. | [Repository](https://github.com/Amirkt20/invoice-processing) |
 
 I'm currently working on more projects and will share them here as they develop.
 
